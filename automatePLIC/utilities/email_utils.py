@@ -80,7 +80,7 @@ def build_email(class_id, reponse_data_values, pre_or_post, email_template):
         "course_identifier": class_id,
         "course_name": reponse_data_values.get("QID9_TEXT"),
         "course_number": reponse_data_values.get("QID10_TEXT"),
-        "change_url": "https://cornell.ca1.qualtrics.com/jfe/form/SV_3EHa64tHQIJZQEu",
+        "change_url": "https://cornell.ca1.qualtrics.com/jfe/form/SV_3INpKjeS7Mjss06",
         "survey_admin": "Cornell Physics Education Research Lab",
         "dashboard_url": f'https://plicdashboard.streamlit.app/?class_id={class_id}',
         "open_date": post_open_date
