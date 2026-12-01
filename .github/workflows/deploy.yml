@@ -10,9 +10,6 @@ env:
 jobs:
   detect-changes:
     runs-on: ubuntu-latest
-    permissions:
-      id-token: write # Required for requesting the JWT OIDC token
-      contents: read  # Required for actions/checkout
     outputs:
       automatePLIC: ${{ steps.changes.outputs.automatePLIC }}
       changePLICDates: ${{ steps.changes.outputs.changePLICDates }}
@@ -39,6 +36,9 @@ jobs:
   deploy:
     needs: detect-changes
     runs-on: ubuntu-latest
+    permissions:
+      id-token: write # Required for requesting the JWT OIDC token
+      contents: read  # Required for actions/checkout
     strategy:
       matrix:
         include:
