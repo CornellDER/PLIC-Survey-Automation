@@ -1,4 +1,3 @@
-#
 # automatePLIC Lambda function
 import boto3
 import json
